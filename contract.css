@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Mali:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Mali", cursive;
+  text-decoration: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+/* Navbar */
+nav {
+  width: 100%;
+  height: 8vw; /* สูงขึ้นเล็กน้อย */
+  background: linear-gradient(125deg, #ad0000, #fd2e2e);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.nav-container {
+  max-width: 90vw;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-profile-name {
+  color: #fff;
+  font-size: 2vw; /* ขนาดใหญ่ขึ้น */
+  font-weight: 700;
+}
+.nav-profile-cart i {
+  font-size: 2.5vw; /* ขนาดใหญ่ขึ้น */
+  color: #fff;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px; /* เพิ่มช่องว่างด้านบน */
+}
+
+/* Product */
+.product {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 35px; /* เพิ่มช่องว่างระหว่าง Card */
+}
+.product-items {
+  background: #fff;
+  padding: 35px; /* Card ใหญ่ขึ้น */
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(173,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.product-items:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 30px rgba(173,0,0,0.4);
+}
+.project-title {
+  font-size: 2vw; /* ขนาดใหญ่ขึ้น */
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #ad0000;
+}
+.product-items p, .product-items li {
+  font-size: 1.5vw; /* ขนาดใหญ่ขึ้น */
+  margin: 8px 0;
+}
+.product-items ul {
+  list-style-type: disc;
+  padding-left: 25px;
+}
+/* ปุ่มย้อนกลับเล็ก มุมล่าง */
+.back-btn-small {
+  position: fixed;
+  bottom: 20px;       /* ระยะจากขอบล่าง */
+  left: 20px;         /* ถ้าอยากอยู่ขวาเปลี่ยนเป็น right: 20px; */
+  background: linear-gradient(125deg, #ad0000, #fd2e2e);
+  color: #fff;
+  font-size: 1vw;     /* ขนาดเล็ก */
+  padding: 8px 15px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+.back-btn-small:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
